@@ -3,9 +3,8 @@
 Multi-label toxic comment detection for content moderation, built for the **CIS313L Artificial Intelligence Lab Project (Fall 2026)** at Daffodil International University.
 
 **Student:** Salman Mahmud | **ID:** 242-16-073 | **Batch:** 20-B
-**Live app:** [your Streamlit URL]
+**Live app:** (https://toxic-comment-classification-h6nxwy2stka2ngws3ojqmm.streamlit.app/)
 **Notebook:** [your Kaggle notebook link]
-**Dataset:** [your Kaggle dataset link]
 
 ## What it does
 
@@ -22,7 +21,6 @@ It also shows the probability for each label and a recommended moderation action
 | Clean | ✅ Approve |
 
 ## How it works
-
 1. Clean the text (lowercase, remove HTML tags and URLs, collapse whitespace).
 2. Convert it to features with TF-IDF: word 1–2-grams (60,000 features) and character 2–5-grams (40,000 features).
 3. Predict one probability per label with a One-vs-Rest Logistic Regression (balanced class weights).
@@ -45,22 +43,6 @@ Logistic Regression was the best overall and is the model used in this app.
 
 221,193 comments after cleaning, with 1,984 duplicate comments removed. About 90% of comments are clean, and `threat` is the rarest label at 0.31%. The data was split with multi-label stratification into 116,126 train, 38,709 validation, and 66,358 test comments.
 
-## Files
-
-| File | Purpose |
-|---|---|
-| `app.py` | Streamlit web app |
-| `vectorizer.joblib` | Fitted TF-IDF feature extractor |
-| `lr_model.joblib` | Trained Logistic Regression model |
-| `thresholds.joblib` | Tuned per-label thresholds |
-| `requirements.txt` | Python dependencies |
-
-## Run locally
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## Limitations
 
@@ -77,5 +59,3 @@ Transformer models (BERT or Bangla-BERT), Bangla data, cross-validation, model i
 ## References
 
 - Jigsaw / Conversation AI, Toxic Comment Classification Challenge (Kaggle, 2018)
-- Pedregosa et al., "Scikit-learn: Machine Learning in Python," JMLR, 2011
-- Sechidis et al., "On the Stratification of Multi-Label Data," ECML PKDD, 2011
