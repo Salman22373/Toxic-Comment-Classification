@@ -4,7 +4,7 @@ Multi-label toxic comment detection for content moderation, built for the **CIS3
 
 **Student:** Salman Mahmud | **ID:** 242-16-073 | **Batch:** 20-B
 **Live app:** (https://toxic-comment-classification-h6nxwy2stka2ngws3ojqmm.streamlit.app/)
-**Notebook:** [your Kaggle notebook link]](https://www.kaggle.com/code/salmanmahmud24216073/242-16-073-pipeline)
+**Notebook:**(https://www.kaggle.com/code/salmanmahmud24216073/242-16-073-pipeline)
 
 ## What it does
 
